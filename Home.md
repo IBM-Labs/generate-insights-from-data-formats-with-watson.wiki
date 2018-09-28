@@ -1,5 +1,5 @@
 # Short Name 
-Optimize HR Recruitment Process
+Get recommendations by linking structured & unstructured data
 
 # Short Description
 This pattern takes you through end to end process of integrating structured data & unstructured data to generate recommendations using a custom algorithm which is configurable & scalable. 
