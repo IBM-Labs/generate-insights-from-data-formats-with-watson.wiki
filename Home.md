@@ -27,7 +27,7 @@ https://github.ibm.com/sharrkum/optimize-hr-recruitment-process
 
 # Video
 
-  N/A
+  https://youtu.be/wj39DepBVBg
 
 # Overview
 
